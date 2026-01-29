@@ -1,0 +1,5 @@
+pip install uv
+uv init
+uv venv
+#Creating a virtual environment in python
+uv add pygame
